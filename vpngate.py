@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = ""
+DEFAULT_OPTIMAL_API = "https://raw.githubusercontent.com/souipcan/bpcf/refs/heads/main/Asia.txt"
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
@@ -69,9 +69,9 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-    "www.akasantech.com:443",
+  
     # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
-    "www.shopify.com:8443",
+   
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
