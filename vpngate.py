@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://raw.githubusercontent.com/souipcan/bpcf/refs/heads/main/Asia.txt"
+DEFAULT_OPTIMAL_API = ""
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
@@ -69,9 +69,19 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 # 20 个三网优选域名（443）+ 10 个高稳 8443 端口变体；运行前由 Runner 直接做真 CF 探活过滤（零 Worker 额度）
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
-    "hzytjy.cn:2087",
-    # 8443 优选域名（与 443 交替分配，降低单端口拥堵与封锁风险）
-     "www.oopt.eu.cc:8443",
+  "142.248.139.166:443",
+  "74.82.194.234:8443",
+  "151.244.134.69:443",
+  "142.248.137.31:443",
+  "166.88.2.152:2053",
+  "166.88.2.152:2096",
+  "166.88.2.152:2083",
+  "206.190.238.124:443",
+  "212.50.255.131:8443",
+  "166.88.99.59:443",
+  "166.88.22.86:8443",
+  "166.88.22.86:443",
+  "192.243.120.175:8443",
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
