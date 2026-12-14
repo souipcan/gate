@@ -8,8 +8,8 @@ name: VPN Gate Node Check
   #   - cron: '0 */2 * * *'
   #workflow_dispatch:
 on:
-  schedule:
-    - cron: '0 0 * * *'
+  #schedule:
+   # - cron: '0 0 * * *'
   workflow_dispatch:
     inputs:
       max_nodes:
@@ -70,7 +70,6 @@ jobs:
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
           OPTIMAL_API: "https://raw.githubusercontent.com/souipcan/bpcf/refs/heads/main/Asia.txt"
-          EDGE_HOSTS: "y1.souc.dpdns.org"
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
