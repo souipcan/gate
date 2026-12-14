@@ -69,6 +69,8 @@ jobs:
           MAX_CHECK_NODES: ${{ github.event.inputs.max_nodes || '150' }}
           CHECK_RETRIES: '1'
           EDGE_PER_NODE: '3'
+          OPTIMAL_API: "https://raw.githubusercontent.com/souipcan/bpcf/refs/heads/main/Asia.txt"
+          EDGE_HOSTS: "y1.souc.dpdns.org"
           MIN_SUCCESS_RATIO: '0'
         run: python vpngate.py
 
