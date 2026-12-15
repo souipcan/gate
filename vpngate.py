@@ -70,7 +70,7 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
   "142.248.139.166:443",
-  "74.82.194.234:8443",
+  "74.82.194.234:8443"
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
