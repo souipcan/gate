@@ -61,7 +61,7 @@ DEFAULT_VPNGATE_EXTRA_MIRRORS = (
     "https://raw.githubusercontent.com/rainsstory/vpngate-mirror/main/api/iphone/index.html",
     "https://raw.githubusercontent.com/GeorgeXie2333/vpngate-list-mirror/main/data/vpngate.csv",
 )
-DEFAULT_OPTIMAL_API = "https://raw.githubusercontent.com/souipcan/bpcf/refs/heads/main/Asia.txt"
+DEFAULT_OPTIMAL_API = ""
 
 # 占位符检测：命中任意一个就认为用户还没配置
 PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
@@ -70,6 +70,11 @@ PLACEHOLDER_MARKERS = ("你的", "YOUR_", "YOUR-", "example.com", "yourdomain")
 DEFAULT_EDGE_HOSTS = [
     # 443 优选域名（20 个三网优化核心池）
   "142.248.139.166:443",
+  "103.20.222.175:443",
+  "103.103.245.105:443",
+  "64.90.18.212:443",
+  "103.20.222.151:443",
+  "38.175.192.95:443",
   "74.82.194.234:8443"
 ]
 
